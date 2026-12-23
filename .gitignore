@@ -34,3 +34,8 @@ Thumbs.db
 
 # Capacitor
 capacitor.config.json
+
+# Local tool files
+.wrangler/
+.vercel/
+.tanstack/tmp/
